@@ -89,8 +89,7 @@ class _VisionScreenState extends State<VisionScreen> {
           AiImagePart(image2File.path),
         ]);
 
-        final response = await visionHearingChat
-            .askWithPrompt(prompt)
+        final response = await (await visionHearingChat.askWithPrompt(prompt))
             .completed();
 
         setState(() {

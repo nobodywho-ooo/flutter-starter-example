@@ -417,10 +417,10 @@ packages:
     dependency: "direct main"
     description:
       name: nobodywho
-      sha256: bf490e7c2deffe2bfdf8f0d69dbc13320aece4080df7fd989e6dd47573d102a2
+      sha256: "0b28f23a3e6b3b0335447f9d4bf6721f27c7f366642d9bf91b689c8d50a34b4f"
       url: "https://pub.dev"
     source: hosted
-    version: "6.0.0"
+    version: "7.0.0"
   objective_c:
     dependency: transitive
     description:

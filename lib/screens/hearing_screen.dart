@@ -81,8 +81,7 @@ class _HearingScreenState extends State<HearingScreen> {
           AiAudioPart(audioFile.path),
         ]);
 
-        final response = await visionHearingChat
-            .askWithPrompt(prompt)
+        final response = await (await visionHearingChat.askWithPrompt(prompt))
             .completed();
 
         setState(() {

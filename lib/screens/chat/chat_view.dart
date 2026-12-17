@@ -50,8 +50,8 @@ class _ChatViewState extends State<ChatView> {
       _textController.clear();
 
       try {
-        final tokenStream = skipThinkingTags(chat.ask(userInput));
         final startTime = DateTime.now();
+        final tokenStream = skipThinkingTags(await chat.ask(userInput));
         DateTime? firstTokenTime;
         int tokenCount = 0;
 
